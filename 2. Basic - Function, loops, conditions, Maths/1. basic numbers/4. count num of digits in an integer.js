@@ -4,7 +4,7 @@
 //2. while loop ==> remove the last digit and increase count 
 
 
-// //1. convert into string and count length
+//1. convert into string and count length
 function countDigits(number) {
     if (number === 0) {
         return 1;
@@ -22,7 +22,7 @@ console.log(countDigits(-456));  // 3
 console.log(countDigits(0));     // 1
 
 
-// //2. while loop
+//2. while loop
 // dividing an integer by 10 and removing the decimal part removes its last digit.
 
 
