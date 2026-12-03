@@ -50,7 +50,7 @@ Constraints:
 
 . n = nums. length
 
-. 1 <= n <= 104
+. 1 <= n <= 10^4(10,000)
 
 . 0 <= nums[i] <= n
 
@@ -62,3 +62,47 @@ complexity and 0(n) runtime complexity?
 
 */
 
+// Approach 1: Brute Force
+// Intuition
+// What is the simplest way to find a missing number?
+
+// Check every number from 0 to n and search for it inside the array.
+
+// If a number does not exist inside the array, return it.
+
+
+// Approach 2: Sorting
+// Intuition
+// If we sort the array, the numbers should appear in increasing order.
+
+// Normally, when there is no missing number before an index, the number and its index should be equal.
+// Index:    0  1  2  3  4
+// Value:    0  1  2  3  4
+
+// If a number is missing, this pattern breaks.
+
+
+
+
+
+// Approach 3: Total sum from 0 to n  minus partial sum
+
+function missingNum(nums) {
+    let n = nums.length;
+
+    let totalSum = n * (n+1)/2;
+
+    let partialSum = 0;
+
+    for (let i = 0; i < n; i++) {
+        partialSum = partialSum + nums[i];
+    }
+
+    return totalSum - partialSum;
+    
+}
+
+
+console.log(missingNum([3,0,1]));        // 2
+console.log(missingNum([0,1]));          // 2
+console.log(missingNum([9,6,4,2,3,5,7,0,1])); // 8
