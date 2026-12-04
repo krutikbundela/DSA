@@ -1,17 +1,11 @@
 /**
  * 485. Max Consecutive Ones
 
-tspics
 
 Given a binary array nums, return the maximum number of consecutive 1's in the array.
 
 S
 
-Easy
-
-EE Companies
-
-Hint
 
 Example 1:
 
