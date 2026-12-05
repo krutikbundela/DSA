@@ -25,3 +25,29 @@ Constraints:
 
 . nums [i] is either 0 or 1
  */
+
+/*
+
+keep track of currentMax and Max.
+*/
+
+
+function maxOnes(nums) {
+    let currentMax = 0;
+    let max = 0;
+
+    for (let i = 0; i < nums.length; i++) {
+
+        if (nums[i] === 1) {
+            currentMax++;
+
+            max = Math.max(max, currentMax);
+
+        } else {
+            currentMax = 0
+        }
+    }
+    return max;
+}
+
+console.log(maxOnes([1, 0, 1, 1, 0, 1, 1, 1]));
